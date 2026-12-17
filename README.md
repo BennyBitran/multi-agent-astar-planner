@@ -2,6 +2,9 @@
 
 An optimal **A\*** search solver for multi-agent island logistics (trucks, capacity-constrained ferries, and weighted packages), engineered to solve heavily symmetric, multi-island bottleneck graphs in milliseconds.
 
+![Island Logistics Domain and A* Benchmark](assets/island_logistics_overview.png)
+
+
 ## Algorithmic Highlights
 
 - **Bit-Packed Canonical Symmetry Breaking (`_LogisticsState`):** Identical trucks, ferries, and package types are canonicalized via bit-packed integer keys and sorted tuple signatures inside `__hash__` / `__eq__`, collapsing exponential permutation symmetries in the A* open/closed sets.
